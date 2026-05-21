@@ -1132,8 +1132,8 @@ footer {
   }
   #btn-humburger {
     display: inline;
-    padding: 2px;
-    font-size: 1rem;
+    /* padding: 2px; */
+    font-size:30px;
     border-radius: 6px;
     background: var(--bg2);
     border: none;
