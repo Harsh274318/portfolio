@@ -28,7 +28,8 @@
             </div>
             <div>HVP</div>
         </div>
-        <div class="humburger">
+        <button id="btn-humburger" onclick="showHum()"><i class="fa-solid fa-bars" style="color: #7c5cfc;"></i></button>
+        <div class="humburger" onclick="showHum()">
             <ul class="hum-nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -478,6 +479,12 @@
                 block.classList.remove("block")
             }
         })
+        let hum = document.querySelector(".humburger")
+        let btn_hum = document.getElementById("btn-humburger")
+        function showHum() {
+            hum.classList.toggle("showHum")
+            btn_hum.classList.toggle("rotate")
+        }
 
         document.querySelectorAll('a, button').forEach(el => {
             el.addEventListener('mouseenter', () => {
